@@ -246,15 +246,8 @@ main > .seccion:last-child { padding-bottom: clamp(3rem, 6vw, 4.5rem); }
 .alianza-lado:hover .alianza-logo { transform: translateY(-4px); }
 .alianza-lado figcaption { display: flex; flex-direction: column; gap: .45rem; }
 .alianza-nombre { font: 400 clamp(1.15rem, 1.8vw, 1.4rem)/1.25 var(--serif); }
-.alianza-nexo { display: flex; align-items: center; gap: .75rem; height: 52px; }
-.alianza-nexo .filete { flex: 1; min-width: 2rem; background: linear-gradient(90deg, transparent, var(--celeste)); }
-.alianza-nexo .filete:last-child { transform-origin: right; background: linear-gradient(90deg, var(--celeste), transparent); }
-.alianza-nodo {
-  position: relative; flex-shrink: 0; display: grid; place-items: center; width: 3.25rem; height: 3.25rem; border-radius: 50%;
-  border: 1px solid var(--celeste); font: 300 1.5rem/1 var(--serif); color: var(--celeste);
-}
-.alianza-nodo::after { content: ''; position: absolute; inset: -1px; border-radius: 50%; border: 1px solid var(--celeste); animation: latido 2.8s var(--ease) infinite; }
-@keyframes latido { from { transform: scale(1); opacity: .7; } to { transform: scale(1.9); opacity: 0; } }
+.alianza-nexo { display: grid; place-items: center; height: 52px; }
+.alianza-nodo { display: grid; color: var(--celeste); }
 @media (min-width: 720px) {
   .alianza-par { grid-template-columns: 1fr minmax(4.5rem, 7rem) 1fr; }
 }
@@ -442,4 +435,4 @@ body { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org
 .pie-sitio::before { width: clamp(12rem, 22vw, 18rem); right: auto; left: -3rem; bottom: -5rem; opacity: .05; }
 .alianzas > .meta { text-align: center; }
 @media (max-width: 560px) { .aliado { flex-basis: calc(50% - .5rem); padding: 1rem .5rem; } .aliado-logo { height: 72px; } .aliado-logo img { max-width: 85%; } }
-.alianza-nodo svg { width: 1.6rem; height: 1.6rem; }
+.alianza-nodo svg { width: 2.75rem; height: 2.75rem; }
