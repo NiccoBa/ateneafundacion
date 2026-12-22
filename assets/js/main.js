@@ -42,6 +42,22 @@
     }
   }
 
+  // --- Flyer ampliado al hacer clic en un curso (sin JS, el enlace abre la imagen) ---
+  const dialogoFlyer = document.getElementById('dialogo-flyer');
+  if (dialogoFlyer) {
+    for (const enlace of document.querySelectorAll('a[data-flyer]')) {
+      enlace.addEventListener('click', e => {
+        e.preventDefault();
+        Object.assign(document.getElementById('flyer-img'), { src: enlace.getAttribute('href'), alt: `Flyer: ${enlace.textContent}` });
+        document.getElementById('flyer-titulo').textContent = enlace.textContent;
+        preview?.classList.remove('visible');
+        dialogoFlyer.showModal();
+      });
+    }
+    dialogoFlyer.querySelector('[data-cerrar]').addEventListener('click', () => dialogoFlyer.close());
+    dialogoFlyer.addEventListener('click', e => { if (e.target === dialogoFlyer) dialogoFlyer.close(); });
+  }
+
   // --- Animaciones (sin GSAP o con movimiento reducido, todo queda visible) ---
   const { gsap, ScrollTrigger } = window;
   if (!gsap || !ScrollTrigger || reducir) return;

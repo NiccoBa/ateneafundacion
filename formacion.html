@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <title>Cursos y programas — Fundación Atenea I+D</title>
   <meta name="description" content="Cursos, diplomaturas y masterclasses dictados por la Fundación Atenea I+D.">
   <meta name="theme-color" content="#F6F3EC">
@@ -14,9 +14,7 @@
   <meta property="og:locale" content="es_AR">
   <link rel="icon" href="assets/img/logos/buho-32.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/img/logos/buho-192.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="assets/css/fuentes.css">
   <link rel="stylesheet" href="assets/css/styles.css">
   <script src="assets/vendor/gsap-3.12.5.min.js" defer></script>
   <script src="assets/vendor/ScrollTrigger-3.12.5.min.js" defer></script>
@@ -64,7 +62,7 @@
             <li class="curso reveal" data-preview="assets/img/eventos/civilidad-tasas-2026.jpg">
               <p class="meta">Con Fundación Civilidad</p>
               <div>
-                <h3>Tasas Municipales: servicio, costo y legalidad</h3>
+                <h3><a class="curso-enlace" href="assets/img/eventos/civilidad-tasas-2026.jpg" data-flyer>Tasas Municipales: servicio, costo y legalidad</a></h3>
                 <p>Formación ejecutiva 100% online · 5 masterclasses (10 h) · 24/11 al 10/12/2026. Doble certificación Civilidad + Atenea I+D, para intendentes, concejales, secretarios de hacienda y equipos técnicos.</p>
               </div>
               <img class="curso-mini" src="assets/img/eventos/civilidad-tasas-2026.jpg" alt="" width="800" height="1000" loading="lazy">
@@ -72,21 +70,21 @@
             <li class="curso reveal">
               <p class="meta">Con Fundación Civilidad</p>
               <div>
-                <h3>Diplomatura para Concejales de Mendoza</h3>
+                <h3><a class="curso-enlace" href="contacto.html">Diplomatura para Concejales de Mendoza</a></h3>
                 <p>Autonomía municipal y cartas orgánicas; régimen municipal de Mendoza y enmienda constitucional.</p>
               </div>
             </li>
             <li class="curso reveal">
               <p class="meta">Escuela de Gobierno</p>
               <div>
-                <h3>Derecho Parlamentario Local y Técnica Legislativa</h3>
+                <h3><a class="curso-enlace" href="escuela.html">Derecho Parlamentario Local y Técnica Legislativa</a></h3>
                 <p>Autonomía y competencia municipal; derecho parlamentario local.</p>
               </div>
             </li>
             <li class="curso reveal">
               <p class="meta">Escuela de Gobierno</p>
               <div>
-                <h3>Trayecto Corrientes</h3>
+                <h3><a class="curso-enlace" href="escuela.html">Trayecto Corrientes</a></h3>
                 <p>Proyecto conjunto en el marco de la Escuela de Gobierno.</p>
               </div>
             </li>
@@ -99,7 +97,7 @@
             <li class="curso reveal" data-preview="assets/img/eventos/ipcam-tributario.jpg">
               <p class="meta">Con IPCAM</p>
               <div>
-                <h3>Derecho Tributario Municipal</h3>
+                <h3><a class="curso-enlace" href="assets/img/eventos/ipcam-tributario.jpg" data-flyer>Derecho Tributario Municipal</a></h3>
                 <p>Para municipios y comunas de Córdoba · 6 módulos · 25 h · online. Docentes: Cristian Altavilla y Rodrigo J. Ranz.</p>
               </div>
               <img class="curso-mini" src="assets/img/eventos/ipcam-tributario.jpg" alt="" width="800" height="1000" loading="lazy">
@@ -107,16 +105,17 @@
             <li class="curso reveal">
               <p class="meta">Con IPCAM</p>
               <div>
-                <h3>Derecho Administrativo Municipal y Procedimiento Administrativo</h3>
+                <h3><a class="curso-enlace" href="contacto.html">Derecho Administrativo Municipal y Procedimiento Administrativo</a></h3>
                 <p>6 módulos · 25 h · híbrido. Docentes: Cristian Altavilla, Eduardo Torres Buteler y Armando Mayor.</p>
               </div>
             </li>
-            <li class="curso reveal">
+            <li class="curso reveal" data-preview="assets/img/eventos/ipcam-faltas.jpg">
               <p class="meta">Con IPCAM</p>
               <div>
-                <h3>Masterclass «Actualidad de la Justicia Municipal de Faltas»</h3>
+                <h3><a class="curso-enlace" href="assets/img/eventos/ipcam-faltas.jpg" data-flyer>Masterclass «Actualidad de la Justicia Municipal de Faltas»</a></h3>
                 <p>A cargo del Dr. Néstor O. Losa.</p>
               </div>
+              <img class="curso-mini" src="assets/img/eventos/ipcam-faltas.jpg" alt="" width="800" height="1132" loading="lazy">
             </li>
           </ul>
         </div>
@@ -126,6 +125,12 @@
       <img class="preview" src="data:," alt="" aria-hidden="true">
     </section>
   </main>
+
+  <dialog id="dialogo-flyer" class="dialogo" aria-labelledby="flyer-titulo">
+    <button type="button" class="dialogo-cerrar" data-cerrar>Cerrar</button>
+    <img id="flyer-img" src="data:," alt="" width="800" height="1000">
+    <div class="dialogo-texto"><h3 id="flyer-titulo"></h3></div>
+  </dialog>
 
   <footer class="pie-sitio oscura">
     <div class="contenedor">
