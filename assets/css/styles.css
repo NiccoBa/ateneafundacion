@@ -376,15 +376,16 @@ button.flyer:hover img { transform: scale(1.04); }
 .carril li > p:last-child { margin-top: .4rem; font-size: .88rem; color: var(--tinta-2); }
 
 .alianzas { margin-top: clamp(4rem, 8vw, 6rem); padding-top: 2rem; border-top: 1px solid var(--filete); }
-.aliados { list-style: none; margin: 1.75rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr)); border-top: 1px solid var(--filete); border-left: 1px solid var(--filete); }
-.aliado { display: flex; flex-direction: column; justify-content: space-between; gap: 1.25rem; padding: 1.75rem 1.25rem 1.1rem; border-right: 1px solid var(--filete); border-bottom: 1px solid var(--filete); transition: background-color .4s var(--ease); }
+.aliados { list-style: none; margin: 2.25rem 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem clamp(1rem, 3vw, 2.5rem); }
+.aliado { flex: 0 1 13.5rem; display: flex; flex-direction: column; align-items: center; gap: 1rem; padding: 1.5rem 1rem 1.25rem; text-align: center; border-radius: 10px; transition: background-color .45s var(--ease), box-shadow .45s var(--ease), transform .45s var(--ease); }
 .aliado-logo { height: 96px; display: grid; place-items: center; }
-.aliado-logo img { max-width: 100%; height: auto; filter: grayscale(1); opacity: .62; mix-blend-mode: multiply; transition: filter .4s var(--ease), opacity .4s var(--ease), transform .4s var(--ease); }
-.aliado-tipo { font: 500 1.7rem/1 var(--serif); letter-spacing: -.01em; color: var(--tinta-2); transition: color .4s var(--ease); }
-.aliado-nombre { font-family: var(--mono); font-size: .66rem; letter-spacing: .12em; text-transform: uppercase; line-height: 1.5; color: var(--tinta-2); }
-.aliado:hover { background: rgba(255, 255, 255, 0.55); }
-.aliado:hover img { filter: none; opacity: 1; transform: scale(1.04); }
-.aliado:hover .aliado-tipo { color: var(--atenea); }
+.aliado-logo img { max-width: 100%; height: auto; filter: grayscale(1); opacity: .55; mix-blend-mode: multiply; transition: filter .45s var(--ease), opacity .45s var(--ease), transform .45s var(--ease); }
+.aliado-tipo { font: 500 1.7rem/1 var(--serif); letter-spacing: -.01em; color: var(--tinta-2); opacity: .75; transition: color .45s var(--ease), opacity .45s var(--ease); }
+.aliado-nombre { font-family: var(--mono); font-size: .66rem; letter-spacing: .12em; text-transform: uppercase; line-height: 1.5; color: var(--tinta-2); transition: color .45s var(--ease); }
+.aliado:hover { background: rgba(255, 255, 255, 0.7); box-shadow: 0 0 0 1px rgba(6, 105, 189, 0.12), 0 14px 40px -12px rgba(6, 105, 189, 0.35); transform: translateY(-4px); }
+.aliado:hover img { filter: none; opacity: 1; transform: scale(1.06); }
+.aliado:hover .aliado-tipo { color: var(--atenea); opacity: 1; }
+.aliado:hover .aliado-nombre { color: var(--atenea); }
 
 /* ---------- 06 Contacto ---------- */
 .contacto-titulo { margin-top: 2rem; font: 330 clamp(4rem, 13vw, 11rem)/.92 var(--serif); letter-spacing: -.045em; }
@@ -439,3 +440,5 @@ body { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org
 }
 #fundacion::before { background-image: url("../img/buho-linea-azul.png"); opacity: .09; top: 8rem; bottom: auto; }
 .pie-sitio::before { width: clamp(12rem, 22vw, 18rem); right: auto; left: -3rem; bottom: -5rem; opacity: .05; }
+.alianzas > .meta { text-align: center; }
+@media (max-width: 560px) { .aliado { flex-basis: calc(50% - .5rem); padding: 1rem .5rem; } .aliado-logo { height: 72px; } .aliado-logo img { max-width: 85%; } }
