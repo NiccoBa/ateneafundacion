@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>Trayectoria — Fundación Atenea I+D</title>
+  <meta name="description" content="Eventos académicos nacionales e internacionales de la Fundación Atenea I+D.">
+  <meta name="theme-color" content="#F6F3EC">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Fundación Atenea I+D">
+  <meta property="og:description" content="Transformando la gestión pública con respaldo académico.">
+  <meta property="og:image" content="assets/img/logos/atenea-logo.png">
+  <meta property="og:locale" content="es_AR">
+  <link rel="icon" href="assets/img/logos/buho-32.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/logos/buho-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/vendor/gsap-3.12.5.min.js" defer></script>
+  <script src="assets/vendor/ScrollTrigger-3.12.5.min.js" defer></script>
+  <script src="assets/js/data/eventos.js" defer></script>
+  <script src="assets/js/eventos.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Ir al contenido</a>
+
+  <header class="masthead">
+    <div class="contenedor masthead-fila">
+      <a class="masthead-logo" href="index.html" aria-label="Fundación Atenea I+D, inicio">
+        <img src="assets/img/logos/atenea-logo.png" alt="Atenea I+D" width="1200" height="270">
+      </a>
+      <nav class="nav-principal" aria-label="Secciones">
+        <a href="index.html#fundacion">Fundación</a>
+        <a href="escuela.html">Escuela</a>
+        <a href="formacion.html">Formación</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="trayectoria.html" aria-current="page">Trayectoria</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-movil">Menú</button>
+    </div>
+    <div class="progreso" aria-hidden="true"></div>
+  </header>
+
+  <nav id="menu-movil" class="menu-movil" aria-label="Secciones" hidden>
+    <a href="index.html#fundacion">Fundación</a>
+    <a href="escuela.html">Escuela</a>
+    <a href="formacion.html">Formación</a>
+    <a href="servicios.html">Servicios</a>
+    <a href="trayectoria.html" aria-current="page">Trayectoria</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+
+  <main id="contenido" tabindex="-1">
+    <section id="trayectoria" class="seccion" aria-labelledby="trayectoria-titulo">
+      <div class="contenedor">
+        <div class="cabecera"><span>§ 05</span><span class="filete" data-filete></span><span>Trayectoria</span></div>
+        <div class="trayectoria-cabeza">
+          <h2 id="trayectoria-titulo" class="titulo-seccion">Una agenda académica con <em>proyección internacional</em></h2>
+          <p class="texto-lateral">Seminarios, conferencias y presentaciones realizadas en 2022 junto a universidades de Argentina, España, Italia, México y Brasil. Tocá un flyer para ampliarlo.</p>
+        </div>
+        <div class="trayectoria-controles">
+          <div class="filtros" role="group" aria-label="Filtrar eventos">
+            <button type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+            <button type="button" data-filtro="internacional" aria-pressed="false">Internacionales</button>
+            <button type="button" data-filtro="nacional" aria-pressed="false">Nacionales</button>
+            <button type="button" data-filtro="seminario" aria-pressed="false">Seminarios y libros</button>
+          </div>
+          <div class="carril-nav">
+            <button type="button" data-carril="-1">Anterior</button>
+            <button type="button" data-carril="1">Siguiente</button>
+          </div>
+        </div>
+      </div>
+      <ul id="eventos-lista" class="carril" aria-label="Eventos"></ul>
+
+      <div class="contenedor alianzas">
+        <p class="meta reveal">Junto a</p>
+        <p class="alianzas-lista reveal">
+          <span>Universidad Nacional de Córdoba</span> <span>Universidad de Granada</span> <span>Universidad Rey Juan Carlos</span> <span>Universidad Siglo 21</span> <span>Universidad Austral</span> <span>Tirant lo Blanch</span> <span>Editorial Olejnik</span> <span>Fundación Civilidad</span> <span>IPCAM</span> <span>Unión Iberoamericana de Municipalistas</span> <span>Oficina Anticorrupción</span> <span>JUFEJUS</span>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-sitio oscura">
+    <div class="contenedor">
+      <a class="siguiente" href="contacto.html">
+        <span class="meta">Siguiente</span>
+        <span class="siguiente-titulo">Contacto</span>
+      </a>
+      <div class="pie">
+        <img src="assets/img/logos/atenea-logo.png" alt="Atenea I+D" width="1200" height="270" loading="lazy">
+        <p>© <span id="anio"></span> Fundación Atenea I+D · <a href="mailto:info@fatenea.com">info@fatenea.com</a> · <a href="tel:+5493512558899">+54 9 3512 55-8899</a></p>
+      </div>
+    </div>
+  </footer>
+  <dialog id="dialogo-evento" class="dialogo" aria-labelledby="dialogo-titulo">
+    <button type="button" class="dialogo-cerrar" data-cerrar>Cerrar</button>
+    <img id="dialogo-img" src="data:," alt="" width="800" height="1000">
+    <div class="dialogo-texto">
+      <p id="dialogo-meta" class="meta"></p>
+      <h3 id="dialogo-titulo"></h3>
+      <p id="dialogo-expositores"></p>
+    </div>
+  </dialog>
+</body>
+</html>
