@@ -245,9 +245,9 @@ main > .seccion:last-child { padding-bottom: clamp(3rem, 6vw, 4.5rem); }
 .alianza-lado figcaption { display: flex; flex-direction: column; gap: .45rem; }
 .alianza-nombre { font: 400 clamp(1.15rem, 1.8vw, 1.4rem)/1.25 var(--serif); }
 .alianza-nexo { display: grid; place-items: center; height: 52px; }
-.alianza-nodo { display: grid; color: var(--celeste); }
+.alianza-nodo { display: grid; width: 100%; place-items: center; }
 @media (min-width: 720px) {
-  .alianza-par { grid-template-columns: 1fr minmax(4.5rem, 7rem) 1fr; }
+  .alianza-par { grid-template-columns: 1fr minmax(6rem, 9rem) 1fr; }
 }
 .lista-editorial li { position: relative; transition: padding-left .5s var(--ease); }
 .lista-editorial li::before {
@@ -433,4 +433,4 @@ body { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org
 .pie-sitio::before { width: clamp(12rem, 22vw, 18rem); right: auto; left: -3rem; bottom: -5rem; opacity: .05; }
 .alianzas > .meta { text-align: center; }
 @media (max-width: 560px) { .aliado { flex-basis: calc(50% - .5rem); padding: 1rem .5rem; } .aliado-logo { height: 72px; } .aliado-logo img { max-width: 85%; } }
-.alianza-nodo svg { width: 2.75rem; height: 2.75rem; }
+.alianza-nodo svg { width: min(100%, 9rem); height: auto; }
