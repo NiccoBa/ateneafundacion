@@ -250,7 +250,7 @@ main > .seccion:last-child { padding-bottom: clamp(3rem, 6vw, 4.5rem); }
 .alianza-nexo .filete { flex: 1; min-width: 2rem; background: linear-gradient(90deg, transparent, var(--celeste)); }
 .alianza-nexo .filete:last-child { transform-origin: right; background: linear-gradient(90deg, var(--celeste), transparent); }
 .alianza-nodo {
-  position: relative; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%;
+  position: relative; flex-shrink: 0; display: grid; place-items: center; width: 3.25rem; height: 3.25rem; border-radius: 50%;
   border: 1px solid var(--celeste); font: 300 1.5rem/1 var(--serif); color: var(--celeste);
 }
 .alianza-nodo::after { content: ''; position: absolute; inset: -1px; border-radius: 50%; border: 1px solid var(--celeste); animation: latido 2.8s var(--ease) infinite; }
@@ -442,3 +442,4 @@ body { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org
 .pie-sitio::before { width: clamp(12rem, 22vw, 18rem); right: auto; left: -3rem; bottom: -5rem; opacity: .05; }
 .alianzas > .meta { text-align: center; }
 @media (max-width: 560px) { .aliado { flex-basis: calc(50% - .5rem); padding: 1rem .5rem; } .aliado-logo { height: 72px; } .aliado-logo img { max-width: 85%; } }
+.alianza-nodo svg { width: 1.6rem; height: 1.6rem; }
